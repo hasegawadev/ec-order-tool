@@ -2,3 +2,7 @@ output/
 __pycache__/
 *.pyc
 config.json
+build/
+dist/
+*.spec
+納品物_EC受注データ変換ツール/
