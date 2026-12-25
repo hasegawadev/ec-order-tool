@@ -29,4 +29,4 @@ ECサイト（楽天市場等）の受注CSVを読み込み、配送伝票発行
    ```bash
    python main.py
    ```
-<img width="682" height="612" alt="スクリーンショット 2026-11-15 014622" src="https://github.com/user-attachments/assets/f97e191f-21fc-459a-bc1e-d7dc4b351785" />
+<img width="682" height="612" alt="スクリーンショット 2026-11-15 014622" src="screenshot.png" />
